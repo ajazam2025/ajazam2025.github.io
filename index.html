@@ -712,6 +712,51 @@
       or academic enquiries.
     </p>
 
+    <form
+      class="contact-form"
+      id="contact-form"
+      action="https://formsubmit.co/gid.ajaz@gmail.com"
+      method="POST">
+
+      <input type="hidden" name="_subject" value="New message from your website (ajazam2025.github.io)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="form-row">
+        <label>Name *
+          <input type="text" name="name" required>
+        </label>
+        <label>Email *
+          <input type="email" name="email" required>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label>Institution / Organisation
+          <input type="text" name="institution">
+        </label>
+        <label>Purpose
+          <select name="purpose">
+            <option>Research collaboration</option>
+            <option>Postdoc / faculty opportunity</option>
+            <option>Data or code request</option>
+            <option>Invited talk / workshop</option>
+            <option>Student enquiry</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+
+      <label>Message *
+        <textarea name="message" rows="5" required placeholder="Briefly describe why you would like to connect"></textarea>
+      </label>
+
+      <button type="submit">Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+
+    </form>
+
   </div>
 
 

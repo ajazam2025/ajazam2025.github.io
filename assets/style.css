@@ -1219,3 +1219,66 @@ footer {
   }
 
 }
+
+/* =========================================================
+   PUBLICATION SNAPSHOTS
+========================================================= */
+
+.pubs li {
+  grid-template-columns: 65px 1fr 190px;
+  align-items: start;
+}
+
+.pub-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  padding: 6px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dce4e6;
+  border-radius: 8px;
+  transition: box-shadow .2s, transform .2s;
+}
+
+.pub-thumb:hover {
+  box-shadow: 0 8px 22px rgba(20, 50, 60, .14);
+  transform: translateY(-2px);
+}
+
+.pub-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.pub-thumb-text {
+  background: #f3f7f8;
+  color: #52656f;
+  font-size: 13px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.publication-list article {
+  grid-template-columns: 80px 1fr 150px;
+  align-items: start;
+}
+
+.publication-list .pub-thumb {
+  height: 96px;
+}
+
+@media (max-width: 800px) {
+  .pubs li,
+  .publication-list article {
+    grid-template-columns: 55px 1fr;
+  }
+
+  .pubs li .pub-thumb,
+  .publication-list .pub-thumb {
+    grid-column: 2;
+    height: 160px;
+  }
+}

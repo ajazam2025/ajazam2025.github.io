@@ -1357,3 +1357,8 @@ footer {
 @media (max-width: 800px) {
   .contact-form .form-row { grid-template-columns: 1fr; }
 }
+
+/* Visitor counter */
+footer { align-items: center; }
+.visit-count img { display: block; border-radius: 4px; }
+@media (max-width: 800px) { footer { flex-wrap: wrap; } }

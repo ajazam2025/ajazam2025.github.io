@@ -1362,3 +1362,56 @@ footer {
 footer { align-items: center; }
 .visit-count img { display: block; border-radius: 4px; }
 @media (max-width: 800px) { footer { flex-wrap: wrap; } }
+
+/* =========================================================
+   RECOGNITION
+========================================================= */
+
+.recognition { padding-top: 0; }
+
+.award-card {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 18px;
+  padding: 24px 28px;
+  border: 1px solid #dce4e6;
+  border-left: 4px solid #b8892b;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #fbf8f1, #fff 60%);
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow .2s, transform .2s;
+}
+
+.award-card:hover {
+  box-shadow: 0 10px 26px rgba(20, 50, 60, .12);
+  transform: translateY(-2px);
+}
+
+.award-badge {
+  flex: none;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #1d2c33;
+  border: 3px solid #b8892b;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.award-badge strong { font-size: 19px; line-height: 1.1; }
+.award-badge span { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #e6cf9c; }
+
+.award-text h3 { margin: 0 0 6px; font-size: 20px; }
+.award-text p { margin: 0 0 4px; color: #52656f; font-size: 14px; }
+.award-text .award-meta { color: #7a898f; font-size: 12.5px; }
+.award-link { display: inline-block; margin-top: 8px; color: #0d6478; font-weight: 700; font-size: 14px; }
+
+@media (max-width: 800px) {
+  .award-card { flex-direction: column; align-items: flex-start; }
+}
